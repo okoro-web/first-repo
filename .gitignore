@@ -1,6 +1,4 @@
-.env
-.log
-node_modules/
-.evn
-debug.log
 secret.txt
+debug.log
+.evn
+node_modules/
